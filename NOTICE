@@ -1,0 +1,8 @@
+Claude Telegram Helper
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+src/server.ts is a modified work derived from the Telegram
+channel plugin in https://github.com/anthropics/claude-plugins-official
+(external_plugins/telegram), Copyright Anthropic, PBC, Apache-2.0.
+Changes: single-owner access by Telegram user id, chat management, eager media
+download, voice transcription, diagram rendering tool, Russian UI.

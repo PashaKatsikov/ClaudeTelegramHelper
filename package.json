@@ -1,0 +1,17 @@
+{
+  "name": "claude-telegram-helper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram front-end for a long-running Claude Code session: multiple chats, files, voice, diagrams.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "bun src/cli.ts start",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "grammy": "^1.21.0",
+    "zod": "^3.23.0"
+  }
+}

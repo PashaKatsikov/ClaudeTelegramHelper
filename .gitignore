@@ -1,0 +1,7 @@
+# secrets and runtime state — never commit
+.env
+state/
+workspace/
+node_modules/
+*.log
+.DS_Store

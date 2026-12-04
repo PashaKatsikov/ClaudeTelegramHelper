@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# cctg — thin launcher for src/cli.ts
+ROOT="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}" 2>/dev/null || echo "${BASH_SOURCE[0]}")")/.." && pwd)"
+export PATH="$HOME/.bun/bin:$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+exec bun "$ROOT/src/cli.ts" "$@"
